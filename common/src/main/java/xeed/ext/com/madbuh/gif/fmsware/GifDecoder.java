@@ -1,4 +1,4 @@
-package xeed.ext.com.madgag.gif.fmsware;
+package xeed.ext.com.madbuh.gif.fmsware;
 
 import java.awt.*;
 import java.awt.image.BufferedImage;
